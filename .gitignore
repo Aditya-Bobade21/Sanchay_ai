@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+env/
+
+# API Keys — NEVER push these
+backend/config.py
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
